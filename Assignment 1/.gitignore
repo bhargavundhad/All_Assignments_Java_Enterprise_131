@@ -1,0 +1,15 @@
+# Ignore build artifacts
+build/
+
+# Ignore NetBeans private configuration
+nbproject/private/
+
+# Ignore compiled Java classes
+*.class
+
+# Ignore JAR files
+*.jar
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db

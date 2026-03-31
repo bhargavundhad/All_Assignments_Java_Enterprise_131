@@ -1,0 +1,18 @@
+# Ignore Maven/NetBeans build artifacts and IDE files
+# For all sub-projects in Assignment_2
+
+# Maven target directories
+Fashion_Store_Website/target/
+
+# NetBeans private configuration
+Fashion_Store_Website/nb-configuration.xml
+
+# Compiled Java classes
+*.class
+
+# WAR files
+*.war
+
+# OS-specific files
+.DS_Store
+Thumbs.db

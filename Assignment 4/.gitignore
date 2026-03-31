@@ -1,0 +1,25 @@
+# Ignore Maven/NetBeans build artifacts and IDE files for all sub-projects in Assignment 4
+
+# Maven target directories
+Q1/target/
+Q2/target/
+Q3/target/
+Q4/target/
+Q5/target/
+
+# NetBeans private configuration
+Q1/nb-configuration.xml
+Q2/nb-configuration.xml
+Q3/nb-configuration.xml
+Q4/nb-configuration.xml
+Q5/nb-configuration.xml
+
+# Compiled Java classes
+*.class
+
+# WAR files
+*.war
+
+# OS-specific files
+.DS_Store
+Thumbs.db
